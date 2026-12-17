@@ -3,7 +3,7 @@ from selenium.webdriver.remote.webelement import WebElement
 from selenium.webdriver.support.wait import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
 
-class LoginPage:
+class HomePage:
 
     button_login_xpath="//span[text()='Login']"
 

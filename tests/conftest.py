@@ -12,8 +12,7 @@ def setup(browser):
         driver = webdriver.Edge()
 
     else:
-        driver = webdriver.firefox()
-
+        driver = webdriver.Edge()
         return driver
 
 def pytest_addoption(parser):
